@@ -1,0 +1,208 @@
+body{ /*Comentarios acerca del body*/
+    background-color: black; /*Color de fondo:negro, en caso de que la imagen no funcionara*/
+    background-image: url("mundo.png"); /*Imagen de fondo*/
+    background-size: cover;/*Cubre el contendor completo, en este caso con la imagen*/
+    background-position: center;/*Posicion de la imagen centrada*/
+    background-repeat: no-repeat;/*Solo se repite una vez la imagen*/
+    background-attachment: fixed;/*La imagen esta fija*/
+}
+
+h3{ /*Comentarios acerca de los titulos h3*/
+    font-size: xx-large;/*Tamaño de la letra, xx-large*/
+    font-weight: bold;/*Letra en negrita, aunque ya viene definida por ser un título*/
+    font-style: oblique;/*Estilo de fuente, oblique*/
+    text-align: center;/*Posición del texto, centro*/
+    text-transform: uppercase;/*Todas las letras de la palabra en mayúscula*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;/*Tipo de fuente*/
+    
+}
+h4{/*Comentarios acerca de los titulos h4*/
+    font-size: x-large;/*Tamaño de la letra, x-large*/
+    font-weight: bold;/*Letra en negrita, aunque ya viene definida por ser un título*/
+    font-style: italic;/*Estilo de fuente, italic*/
+    text-align: center;/*Posición del texto, centro*/
+    border-style: solid;/*Estilo de borde, sólido*/
+    border-width: 5px;/*Tamaño del borde, 5px*/
+    border-color: black;/*Color del borde, negro*/
+    background-color: beige;/*Color de fondo del contenedor, beige*/
+}
+h5{ /*Comentarios acerca de los titulos h5*/
+    font-size: medium;/*Tamaño de letra*/
+}
+
+p{ /*Comentarios acerca de los párrafos*/
+    font-family: Arial, Helvetica, sans-serif;/*Familia de la fuente*/
+    text-indent: 25px;/*Sangría*/
+ }
+
+.foto{ /*Comentarios acerca de las imagenes*/
+    margin: auto;/*Margen centrado*/
+    text-align: center;/*Alineación del texto*/
+    width: 500px ;/*Ancho del bloque*/
+    border-style: solid;/*Estilo del borde*/
+    border-width: 5px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    background-color: rgba(190, 191, 173, 0.232);
+}
+#titulo{/*Comentarios acerca del título principal, REDES SOCIALES*/
+    height: 150px;/*Altura de la caja 150px*/
+    margin: 30px auto;/*Margen de 30px, centrado*/
+    padding: 20px;/*Margen interno del contenedor de 20px*/
+    color: rgb(211, 181, 12);/*Color del texto negro*/
+    border-style: double;/*Estilo de borde, doble*/
+    border-width: 1em;/*Tamaño del borde 1 em*/
+    border-color: rgb(33, 21, 29);/*Color del borde negro*/
+    background-color: rgb(45, 53, 132);/*Color de fondo, tono de azul RGB*/
+    text-align: center; /*Posición del texto en el centro*/
+    font-size: x-large;/*Tamaño de la letra*/
+    font-style: italic;/*Estilo del texto*/
+    font-weight: bold;/*Texto en negrita*/
+    word-spacing: 2px;/*Espacio entre palabras*/
+    letter-spacing: 2px;/*Espacio entre letras*/
+    text-shadow: rgb(17, 223, 51) 0.8px -1px 2px;/*Sombra del texto amarilla*/
+    text-transform: uppercase;/*Todo el texto en mayúsculas*/
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;/*Familia de la fuente*/
+    position: sticky;/*Posicion de la caja fija, se desplaza hacia abajo conforme bajas*/
+    top: 0;/*Colocación*/
+    opacity: 0.9;/*Opacidad 0,9*/
+}
+#indice{ /*Comentarios acerca del índice*/
+    width: 1000px;/*Ancho del bloque*/
+    margin: 30px auto; /*Margen de 30px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: groove;/*Estilo de borde*/
+    border-width: 20px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    opacity: 0.5;/*Opacidad del 0.5, la mitad*/
+    color: black;/*color del texto negro*/
+    text-align: justify;/*Alineación del texto, justificada*/
+    background-color: bisque; /*Color de fondo del bloque*/  
+}
+.presentacion{ /*Comentarios acerca de la presentacón*/
+    width: 1000px;/*Ancho del bloque*/
+    margin: 20px auto; /*Margen de 20px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: groove;/*Estilo de borde*/
+    border-width: 20px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    background-color: bisque;/*Color de fondo del bloque*/
+    color: rgb(38, 35, 35);/*Color del texto*/
+}
+.redessociales{ /*Comentarios acerca del bloque redes sociales, titulo secundario*/
+    font-size: xx-large;/*Tamaño de la fuente/texto*/
+    width: 1300px;/*Ancho del bloque*/
+    margin: 20px auto; /*Margen de 20px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: solid;/*Estilo de borde*/
+    border-width: 10px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    background-color: rgb(142, 95, 37);/*Color de fondo del bloque*/
+    text-align: center;/*Alineación del texto, centrada*/
+}
+.introduccion{ /*Comentarios acerca de la introducción*/
+    width: 1000px;/*Ancho del bloque*/
+    margin: 20px auto; /*Margen de 30px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: solid;/*Estilo de borde*/
+    border-width: 10px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    background-color: rgb(197, 138, 67);/*Color de fondo del bloque*/
+    text-align: justify;/*Alineación del texto, justificada*/
+}
+.recursos{ /*Comentarios acerca de los recursos*/
+    width: 900px;/*Ancho del bloque*/
+    margin: 20px auto;/*Margen de 20px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: groove;/*Estilo del borde*/
+    border-width: 10px;/*Grosor del borde*/
+    border-color: rgb(104, 25, 71);/*Color del borde*/
+    background-color: bisque;/*Color de fondo*/
+    opacity: 0.8;
+}
+
+
+.contexto, .ejemplos, .personajes, .monetizacion{ /*Comentarios generales para contexto, ejemplos, personajes, monetización, es decir para los títulos de cada bloque de temas*/
+    width: 1100px;/*Ancho del bloque*/
+    margin: 20px auto;/*Margen de 20px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: solid;/*Estilo de borde*/
+    border-width: 8px;/*Tamaño del borde*/
+    border-color: black;/*Color del borde*/
+    text-align: center;/*Alineación del texto*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif;/*Familia de la fuente*/
+}
+
+.historia, .uso, .privacidadyseguridad, .instagram, .tiktok, .youtube, .youtubers, .influencers, .publicidad, .marketing, .trabajo{/*Comentarios acerca de los diferentes apartados de cada bloque*/
+    width: 1000px;/*Ancho del bloque*/
+    margin: 20px auto;/*Margen de 20px centrado*/
+    padding: 20px;/*Margen de 20px interno del bloque*/
+    border-style: solid;/*Estilo de borde*/
+    border-width: 5px;/*Tamaño del borde*/
+    border-color: rgb(133, 131, 131);/*Color del borde*/
+}
+
+/*Comentarios acerca del color de fondo de los diferentes bloques*/
+.contexto{
+    background-color: rgb(185, 20, 144);/*Color de fondo del bloque*/
+} 
+.historia, .uso, .privacidadyseguridad{
+    background-color: rgb(170, 117, 157);/*Color de fondo del bloque*/
+}
+
+.ejemplos{
+    background-color: rgb(61, 172, 39);/*Color de fondo del bloque*/
+} 
+.instagram, .tiktok, .youtube{
+    background-color: rgb(112, 165, 102);/*Color de fondo del bloque*/
+}
+
+.personajes{
+    background-color: rgb(209, 91, 23);/*Color de fondo del bloque*/
+} 
+.youtubers, .influencers{
+    background-color: rgb(176, 112, 75);/*Color de fondo del bloque*/
+}
+
+.monetizacion{
+    background-color: rgb(60, 128, 155);/*Color de fondo del bloque*/
+}
+.publicidad, .marketing, .trabajo{
+    background-color: rgb(110, 139, 143);/*Color de fondo del bloque*/
+}
+
+.temporizadorr {/*Propiedades del temporizador*/
+    width: 200px;/*Ancho de la caja*/
+    font-family: sans-serif;/*Fuente del texto*/
+    text-align: center;/*Posición del texto centrada*/
+    margin: auto;/*Margen, centrado*/
+    color: rgb(228, 217, 218);/*Color del texto blanco*/
+    font-size: small;/**/
+    position: fixed;/*Posición fija*/
+    bottom: 0;/*Abajo*/
+    left: 0;/*Izquierda*/
+}
+
+.titulo1 {/*Características del título*/
+    font-family: Arial, sans-serif;/*Fuente del texto*/
+    text-align: center;/*Posición del texto centrada*/
+    margin-top: 50px;/*Margen */
+    color: rgb(215, 211, 211);/*Color del texto blanco*/
+
+}
+  
+input {
+  padding: 10px;/*Margen interno de 10px*/
+  margin-bottom: 10px;/*Margen inferior 10px*/
+}
+
+button {
+  padding: 10px 20px;/*Margen interno*/
+  background-color: #007BFF;/*Color de fondo azul del boton*/
+  color: white;/*Color dell texto blanco*/
+  border: none;/*Sin borde*/
+  cursor: pointer;/*Para poder poner y usar con el cursor*/
+}
+
+button:hover {
+  background-color: #0056b3;/*Color de fondo azul*/
+}
